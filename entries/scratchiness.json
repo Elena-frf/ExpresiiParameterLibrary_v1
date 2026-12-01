@@ -1,0 +1,57 @@
+[
+  {
+    "id": "scratchiness-level-01",
+    "group": "scratchiness",
+    "parameter": "scratchiness",
+    "value": 0.0,
+    "unit": "XST normalized value",
+    "image": "images/scratchiness-level-01.png",
+    "xst": "strokes/scratchiness-level-01.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "scratchiness-level-02",
+    "group": "scratchiness",
+    "parameter": "scratchiness",
+    "value": 0.25,
+    "unit": "XST normalized value",
+    "image": "images/scratchiness-level-02.png",
+    "xst": "strokes/scratchiness-level-02.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "scratchiness-level-03",
+    "group": "scratchiness",
+    "parameter": "scratchiness",
+    "value": 0.5,
+    "unit": "XST normalized value",
+    "image": "images/scratchiness-level-03.png",
+    "xst": "strokes/scratchiness-level-03.xst",
+    "baseline": true,
+    "render_status": "rendered"
+  },
+  {
+    "id": "scratchiness-level-04",
+    "group": "scratchiness",
+    "parameter": "scratchiness",
+    "value": 0.75,
+    "unit": "XST normalized value",
+    "image": "images/scratchiness-level-04.png",
+    "xst": "strokes/scratchiness-level-04.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "scratchiness-level-05",
+    "group": "scratchiness",
+    "parameter": "scratchiness",
+    "value": 1.0,
+    "unit": "XST normalized value",
+    "image": "images/scratchiness-level-05.png",
+    "xst": "strokes/scratchiness-level-05.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  }
+]

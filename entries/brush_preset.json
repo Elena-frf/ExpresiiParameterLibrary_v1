@@ -1,0 +1,70 @@
+[
+  {
+    "id": "preset-first-try",
+    "group": "brush_preset",
+    "parameter": "brush_preset",
+    "value": "First Try",
+    "unit": "preset name",
+    "image": "images/preset-first-try.png",
+    "xst": "strokes/preset-first-try.xst",
+    "baseline": true,
+    "render_status": "rendered",
+    "recorded_settings": {
+      "brush_size": 4,
+      "wetness": 0.19,
+      "scratchiness": 1
+    },
+    "observed_f_command_value": null
+  },
+  {
+    "id": "preset-fine",
+    "group": "brush_preset",
+    "parameter": "brush_preset",
+    "value": "Fine",
+    "unit": "preset name",
+    "image": "images/preset-fine.png",
+    "xst": "strokes/preset-fine.xst",
+    "baseline": false,
+    "render_status": "rendered",
+    "recorded_settings": {
+      "brush_size": 3,
+      "wetness": 0.19,
+      "scratchiness": 0
+    },
+    "observed_f_command_value": 0.5
+  },
+  {
+    "id": "preset-all-purpose",
+    "group": "brush_preset",
+    "parameter": "brush_preset",
+    "value": "All Purpose",
+    "unit": "preset name",
+    "image": "images/preset-all-purpose.png",
+    "xst": "strokes/preset-all-purpose.xst",
+    "baseline": false,
+    "render_status": "rendered",
+    "recorded_settings": {
+      "brush_size": 4,
+      "wetness": 0.19,
+      "scratchiness": 0.5
+    },
+    "observed_f_command_value": 0.5
+  },
+  {
+    "id": "preset-large",
+    "group": "brush_preset",
+    "parameter": "brush_preset",
+    "value": "Large",
+    "unit": "preset name",
+    "image": "images/preset-large.png",
+    "xst": "strokes/preset-large.xst",
+    "baseline": false,
+    "render_status": "rendered",
+    "recorded_settings": {
+      "brush_size": 2,
+      "wetness": 0.19,
+      "scratchiness": 1
+    },
+    "observed_f_command_value": 1.0
+  }
+]

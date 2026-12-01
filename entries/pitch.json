@@ -1,0 +1,123 @@
+[
+  {
+    "id": "pitch-level-01",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": -75,
+    "unit": "degrees",
+    "image": "images/pitch-level-01.png",
+    "xst": "strokes/pitch-level-01.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-02",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": -60,
+    "unit": "degrees",
+    "image": "images/pitch-level-02.png",
+    "xst": "strokes/pitch-level-02.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-03",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": -45,
+    "unit": "degrees",
+    "image": "images/pitch-level-03.png",
+    "xst": "strokes/pitch-level-03.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-04",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": -30,
+    "unit": "degrees",
+    "image": "images/pitch-level-04.png",
+    "xst": "strokes/pitch-level-04.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-05",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": -15,
+    "unit": "degrees",
+    "image": "images/pitch-level-05.png",
+    "xst": "strokes/pitch-level-05.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-06",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": 0,
+    "unit": "degrees",
+    "image": "images/pitch-level-06.png",
+    "xst": "strokes/pitch-level-06.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-07",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": 15,
+    "unit": "degrees",
+    "image": "images/pitch-level-07.png",
+    "xst": "strokes/pitch-level-07.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-08",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": 30,
+    "unit": "degrees",
+    "image": "images/pitch-level-08.png",
+    "xst": "strokes/pitch-level-08.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-09",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": 45,
+    "unit": "degrees",
+    "image": "images/pitch-level-09.png",
+    "xst": "strokes/pitch-level-09.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-10",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": 60,
+    "unit": "degrees",
+    "image": "images/pitch-level-10.png",
+    "xst": "strokes/pitch-level-10.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pitch-level-11",
+    "group": "pitch",
+    "parameter": "pitch",
+    "value": 75,
+    "unit": "degrees",
+    "image": "images/pitch-level-11.png",
+    "xst": "strokes/pitch-level-11.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  }
+]

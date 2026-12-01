@@ -1,0 +1,123 @@
+[
+  {
+    "id": "roll-level-01",
+    "group": "roll",
+    "parameter": "roll",
+    "value": -75,
+    "unit": "degrees",
+    "image": "images/roll-level-01.png",
+    "xst": "strokes/roll-level-01.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-02",
+    "group": "roll",
+    "parameter": "roll",
+    "value": -60,
+    "unit": "degrees",
+    "image": "images/roll-level-02.png",
+    "xst": "strokes/roll-level-02.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-03",
+    "group": "roll",
+    "parameter": "roll",
+    "value": -45,
+    "unit": "degrees",
+    "image": "images/roll-level-03.png",
+    "xst": "strokes/roll-level-03.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-04",
+    "group": "roll",
+    "parameter": "roll",
+    "value": -30,
+    "unit": "degrees",
+    "image": "images/roll-level-04.png",
+    "xst": "strokes/roll-level-04.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-05",
+    "group": "roll",
+    "parameter": "roll",
+    "value": -15,
+    "unit": "degrees",
+    "image": "images/roll-level-05.png",
+    "xst": "strokes/roll-level-05.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-06",
+    "group": "roll",
+    "parameter": "roll",
+    "value": 0,
+    "unit": "degrees",
+    "image": "images/roll-level-06.png",
+    "xst": "strokes/roll-level-06.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-07",
+    "group": "roll",
+    "parameter": "roll",
+    "value": 15,
+    "unit": "degrees",
+    "image": "images/roll-level-07.png",
+    "xst": "strokes/roll-level-07.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-08",
+    "group": "roll",
+    "parameter": "roll",
+    "value": 30,
+    "unit": "degrees",
+    "image": "images/roll-level-08.png",
+    "xst": "strokes/roll-level-08.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-09",
+    "group": "roll",
+    "parameter": "roll",
+    "value": 45,
+    "unit": "degrees",
+    "image": "images/roll-level-09.png",
+    "xst": "strokes/roll-level-09.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-10",
+    "group": "roll",
+    "parameter": "roll",
+    "value": 60,
+    "unit": "degrees",
+    "image": "images/roll-level-10.png",
+    "xst": "strokes/roll-level-10.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "roll-level-11",
+    "group": "roll",
+    "parameter": "roll",
+    "value": 75,
+    "unit": "degrees",
+    "image": "images/roll-level-11.png",
+    "xst": "strokes/roll-level-11.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  }
+]

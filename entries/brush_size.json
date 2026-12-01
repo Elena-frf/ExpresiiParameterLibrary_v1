@@ -1,0 +1,90 @@
+[
+  {
+    "id": "brush_size-level-01",
+    "group": "brush_size",
+    "parameter": "brush_size",
+    "value": 0.0,
+    "unit": "canvas units",
+    "image": "images/brush_size-level-01.png",
+    "xst": "strokes/brush_size-level-01.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "brush_size-level-02",
+    "group": "brush_size",
+    "parameter": "brush_size",
+    "value": 1.0,
+    "unit": "canvas units",
+    "image": "images/brush_size-level-02.png",
+    "xst": "strokes/brush_size-level-02.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "brush_size-level-03",
+    "group": "brush_size",
+    "parameter": "brush_size",
+    "value": 2.0,
+    "unit": "canvas units",
+    "image": "images/brush_size-level-03.png",
+    "xst": "strokes/brush_size-level-03.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "brush_size-level-04",
+    "group": "brush_size",
+    "parameter": "brush_size",
+    "value": 3.0,
+    "unit": "canvas units",
+    "image": "images/brush_size-level-04.png",
+    "xst": "strokes/brush_size-level-04.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "brush_size-level-05",
+    "group": "brush_size",
+    "parameter": "brush_size",
+    "value": 4.0,
+    "unit": "canvas units",
+    "image": "images/brush_size-level-05.png",
+    "xst": "strokes/brush_size-level-05.xst",
+    "baseline": true,
+    "render_status": "rendered"
+  },
+  {
+    "id": "brush_size-level-06",
+    "group": "brush_size",
+    "parameter": "brush_size",
+    "value": 5.0,
+    "unit": "canvas units",
+    "image": "images/brush_size-level-06.png",
+    "xst": "strokes/brush_size-level-06.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "brush_size-level-07",
+    "group": "brush_size",
+    "parameter": "brush_size",
+    "value": 6.0,
+    "unit": "canvas units",
+    "image": "images/brush_size-level-07.png",
+    "xst": "strokes/brush_size-level-07.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "brush_size-level-08",
+    "group": "brush_size",
+    "parameter": "brush_size",
+    "value": 7.0,
+    "unit": "canvas units",
+    "image": "images/brush_size-level-08.png",
+    "xst": "strokes/brush_size-level-08.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  }
+]

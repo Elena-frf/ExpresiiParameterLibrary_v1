@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pressure-level-01",
+    "group": "pressure",
+    "parameter": "pressure",
+    "value": 0.00012207,
+    "unit": "normalized contact pressure",
+    "image": "images/pressure-level-01.png",
+    "xst": "strokes/pressure-level-01.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pressure-level-02",
+    "group": "pressure",
+    "parameter": "pressure",
+    "value": 0.2500915525,
+    "unit": "normalized contact pressure",
+    "image": "images/pressure-level-02.png",
+    "xst": "strokes/pressure-level-02.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pressure-level-03",
+    "group": "pressure",
+    "parameter": "pressure",
+    "value": 0.500061035,
+    "unit": "normalized contact pressure",
+    "image": "images/pressure-level-03.png",
+    "xst": "strokes/pressure-level-03.xst",
+    "baseline": true,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pressure-level-04",
+    "group": "pressure",
+    "parameter": "pressure",
+    "value": 0.7500305175,
+    "unit": "normalized contact pressure",
+    "image": "images/pressure-level-04.png",
+    "xst": "strokes/pressure-level-04.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  },
+  {
+    "id": "pressure-level-05",
+    "group": "pressure",
+    "parameter": "pressure",
+    "value": 1.0,
+    "unit": "normalized contact pressure",
+    "image": "images/pressure-level-05.png",
+    "xst": "strokes/pressure-level-05.xst",
+    "baseline": false,
+    "render_status": "rendered"
+  }
+]
