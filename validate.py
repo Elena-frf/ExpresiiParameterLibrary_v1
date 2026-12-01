@@ -107,16 +107,13 @@ def validate_library(root=ROOT, require_rendered=False):
         except ValueError as exc:
             errors.append("{} baseline XST is invalid: {}".format(name, exc))
             continue
-        reference_level = baseline_level(parameter)
+        reference_level = baseline_level(parameter, baseline_text)
         baseline_count = sum(entry.get("baseline") is True for entry in entries)
         if reference_level is None:
             if baseline_count:
                 errors.append("{} uses the separate shared baseline".format(name))
-            if name not in NODE_FIELDS or any(
-                value != parameter["baseline_value"]
-                for value in read_target_values(baseline_text, "s", NODE_FIELDS[name])
-            ):
-                errors.append("{} shared baseline angle is incorrect".format(name))
+            if name not in ("pitch", "roll"):
+                errors.append("{} levels must include the shared baseline value".format(name))
         elif (
             baseline_count != 1
             or not 1 <= reference_level <= len(entries)

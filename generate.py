@@ -107,10 +107,15 @@ def apply_preset(text, parameter, index):
     return text
 
 
-def baseline_level(parameter):
-    if "baseline_level" in parameter:
+def baseline_level(parameter, baseline_text):
+    name = parameter["parameter"]
+    if name == "brush_preset":
         return parameter["baseline_level"]
-    return parameter["levels"].index(parameter["baseline_value"]) + 1
+    baseline_tokens = baseline_text.split()
+    for level, value in enumerate(parameter.get("xst_values", parameter["levels"]), 1):
+        if transform_xst(baseline_text, name, value).split() == baseline_tokens:
+            return level
+    return None
 
 
 def entry_id(parameter_name, level, value):
@@ -124,8 +129,9 @@ def build_library(project_root=ROOT, output_root=ROOT):
     project_root = Path(project_root)
     output_root = Path(output_root)
     parameter_file = project_root / "parameters.json"
-    baseline_file = project_root / "strokes" / "baseline.xst"
     definitions = json.loads(parameter_file.read_text(encoding="utf-8"))
+    baseline_path = Path(definitions["baseline"]["xst"])
+    baseline_file = project_root / baseline_path
     baseline_text = baseline_file.read_text(encoding="utf-8")
     baseline_pressure = read_pressure_profile(baseline_text)
     if (
@@ -148,13 +154,14 @@ def build_library(project_root=ROOT, output_root=ROOT):
     strokes_dir.mkdir(parents=True, exist_ok=True)
     entries_dir.mkdir(parents=True, exist_ok=True)
     images_dir.mkdir(parents=True, exist_ok=True)
-    (strokes_dir / "baseline.xst").write_text(baseline_text, encoding="utf-8")
+    (output_root / baseline_path).write_text(baseline_text, encoding="utf-8")
 
     variant_count = 0
     for parameter in definitions["candidate_parameters"]:
         if parameter["status"] != "included":
             continue
         name = parameter["parameter"]
+        reference_level = baseline_level(parameter, baseline_text)
         records = []
         levels = list(enumerate(parameter["levels"], start=1))
 
@@ -189,7 +196,7 @@ def build_library(project_root=ROOT, output_root=ROOT):
                 "unit": parameter["unit"],
                 "image": "images/{}.png".format(identifier),
                 "xst": "strokes/{}.xst".format(identifier),
-                "baseline": level == baseline_level(parameter),
+                "baseline": level == reference_level,
                 "render_status": "pending_render",
             }
             if name == "wetness":
